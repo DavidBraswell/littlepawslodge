@@ -4,7 +4,8 @@ import { site } from "@/content/site";
 
 export const metadata = {
   title: "About | Callie's Little Paws Lodge",
-  description: "Learn about Callie's Little Paws Lodge.",
+  description: 
+    "Cage-free, at-home luxury boarding in Mobile, AL, where your dog gets one-on-one human attention.",
 };
 
 export default function About() {

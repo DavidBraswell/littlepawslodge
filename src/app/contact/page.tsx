@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 export const metadata = {
   title: "Contact | Callie's Little Paws Lodge",
   description:
-    "Contact Callie's Little Paws Lodge about cage-free dog boarding in Mobile, AL. Send a message, call, or email.",
+    "Contact Callie about cage-free dog boarding in Mobile, AL. Send a message, call, or email.",
 };
 
 export default function Contact() {

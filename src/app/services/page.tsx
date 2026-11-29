@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 export const metadata = {
   title: "Services | Callie's Little Paws Lodge",
-  description: "See what services Callie's Little Paws Lodge offers.",
+  description: "Overnight stays, daycare, drop-in visits, and more at Callie's Little Paws Lodge.",
 };
 
 export default function Services() {

@@ -16,7 +16,7 @@ export default function Home() {
               Leaving your pets is never easy… I’m here to help! I provide an all-inclusive, luxury boarding experience, where your pet receives full attention from me. Your dog will have a chance to make friends, or have their own private space away from the others. It truly is catered to the dog’s needs. 
             </p>
             <p className="mt-4 max-w-xl text-2xl font-body text-cream [text-shadow:0_2px_4px_rgba(0,0,0,0.5),0_4px_16px_rgba(0,0,0,0.4)]">
-              My goal for every guest is a happy, comfortable, and safe stay. Lots of love and kisses are provided, always free of charge.
+              My goal for every guest is a happy, comfortable, and safe stay. You can expect updates about your pet during their stay. Lots of love and kisses are provided, always free of charge.
             </p>
             
             <div className="mt-12 flex flex-wrap justify-center gap-4">
@@ -34,6 +34,7 @@ export default function Home() {
             alt="Happy doggy"
             width={1440}
             height={1813}
+            fetchPriority="high"
             priority
             className="mx-auto h-auto w-128 py-10 md:w-full md:max-w-xl"
           />
