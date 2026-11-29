@@ -20,7 +20,7 @@ export const site = {
     { label: "About Us", href: "/about" },
     { label: "Services & Rates", href: "/services" },
     { label: "FAQs", href: "/faqs" },
-    { label: "Testimonials", href: "/testimonials"},
+    // { label: "Testimonials", href: "/testimonials"},
     { label: "Contact", href: "/contact" },
   ],
 
