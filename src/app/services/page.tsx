@@ -13,7 +13,7 @@ return (
     <main>
       <section className="bg-sand px-6 py-10">
           <div className="mx-auto grid max-w-7xl gap-14 md:grid-cols-2 lg:grid-cols-3">
-            <article className="py-10">
+            <article className="md:py-10">
               <h2 className="font-heading text-3xl text-blush">
                 Services:
               </h2>
@@ -42,7 +42,7 @@ return (
               </p>
             </article>
 
-            <article className="py-10">
+            <article className="md:py-10">
               <h2 className="font-heading text-3xl text-blush">
                 New Client Requirements:
               </h2>
