@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [ 
       { source: "/testimonials", destination: "/", permanent: true }, // redirect testimonials page to home, since the page is gone
-      { source: "/new-page", desintation: "/services", permanent: true}, // redirect new-page visits to services
+      { source: "/new-page", destintation: "/services", permanent: true}, // redirect new-page visits to services
     ];
   },
   turbopack: {
