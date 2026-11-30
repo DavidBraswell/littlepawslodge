@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fredoka, Nunito } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -29,6 +30,7 @@ export default function RootLayout({
   return ( 
     <html lang="en" className={`${fredoka.variable} ${nunito.variable}`}>
       <body className="flex min-h-screen flex-col bg-white font-body text-slate-900 antialiased">
+        <Analytics />
         <Navbar />
         <div className="flex-1">{children}</div>
         <Footer />
