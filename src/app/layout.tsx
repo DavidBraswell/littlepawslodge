@@ -19,7 +19,7 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Callie's Little Paws Lodge",
   description: "Cage-free, at-home luxury boarding in Mobile, AL, where your dog gets one-on-one human attention.",
-  robots: { index: false, follow: false }, // remove at launch 
+  
 };
 
 export default function RootLayout({
